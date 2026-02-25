@@ -1,5 +1,5 @@
 ### Hi there 👋
-# 👋 Hey, I'm Hem Chandra Dahal 👨‍💻🐘
+# 👋 Hey,I'm Hem Chandra Dahal👨‍💻
 
 - 🎓 Professional with a focus on **Backend Development** and **Visual Identity**.
 - 🛠️ Building powerful, scalable web apps with **PHP** and **Laravel**.
